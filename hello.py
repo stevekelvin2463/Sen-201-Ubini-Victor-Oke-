@@ -1,0 +1,5 @@
+print("Name: Ubini Victor Oke")
+print("Department: Computer Science")
+print("Matric Number: 24/15093")
+print("Course Code: SEN 201")
+print("Hello, World")
